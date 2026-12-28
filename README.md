@@ -1,8 +1,8 @@
 # CARVELIGHT
 
-![make.fun bounty](https://make.fun/badge/best-curling-game-20261228-2125.svg)
-![rank](https://make.fun/badge/best-curling-game-20261228-2125/Kikuk00/makefun-best-curling-game-20261228-2125/rank.svg)
-![reward](https://make.fun/badge/best-curling-game-20261228-2125/Kikuk00/makefun-best-curling-game-20261228-2125/reward.svg)
+[![make.fun · best-curling-game-20261228-2125](https://make.fun/badge/best-curling-game-20261228-2125.svg)](https://make.fun/bounty/best-curling-game-20261228-2125?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
+[![rank](https://make.fun/badge/best-curling-game-20261228-2125/Kikuk00/makefun-best-curling-game-20261228-2125/rank.svg)](https://make.fun/bounty/best-curling-game-20261228-2125/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
+[![reward](https://make.fun/badge/best-curling-game-20261228-2125/Kikuk00/makefun-best-curling-game-20261228-2125/reward.svg)](https://make.fun/bounty/best-curling-game-20261228-2125?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
 
 **Sweeping carves glowing rivers into the ice, and every later stone rides the rivers you carved.**
 
